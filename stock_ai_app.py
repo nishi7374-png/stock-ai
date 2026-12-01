@@ -312,7 +312,7 @@ def ask_claude_screening(client, candidates):
 
 ※投資判断はあくまで参考情報です。"""
     with client.messages.stream(
-        model="claude-sonnet-4-5",
+        model="claude-sonnet-5-5",
         max_tokens=1200,
         messages=[{"role": "user", "content": prompt}],
     ) as stream:
@@ -424,7 +424,7 @@ def ask_claude_stream(client, ticker, company_name, ind):
 ※ 投資判断はあくまで参考情報です。"""
 
     with client.messages.stream(
-        model="claude-sonnet-4-5",
+        model="claude-sonnet-5-5",
         max_tokens=1000,
         messages=[{"role": "user", "content": prompt}],
     ) as stream:
