@@ -42,5 +42,9 @@
   {
     "ticker": "三井ES",
     "label": "7003.T"
+  },
+  {
+    "ticker": "7003.T",
+    "label": "三井ES"
   }
 ]
